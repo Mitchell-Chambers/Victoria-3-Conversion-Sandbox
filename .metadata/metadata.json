@@ -1,0 +1,41 @@
+{
+  "name" : "Total Conversion Setup",
+  "id" : "",
+  "version" : "1.0.0",
+  "supported_game_version" : "1.11.*",
+  "short_description" : "A near blank slate for modders seeking to create a Total Conversion mod.",
+  "tags" : [],
+  "relationships" : [],
+  "game_custom_data" : {
+    "multiplayer_synchronized" : true,
+    "replace_paths" : [
+				"common/achievements",
+				"common/character_templates",
+				"common/company_types",
+				"common/country_creation",
+				"common/country_formation",
+				"common/customizable_localization",
+				"common/decisions",
+				"common/flag_definitions",
+				"common/journal_entries",
+				"common/history",
+				"common/history/ai",
+				"common/history/buildings",
+				"common/history/countries",
+				"common/history/characters",
+				"common/history/diplomacy",
+				"common/history/diplomatic_plays",
+				"common/history/interests",
+				"common/history/governments",
+				"common/history/global",
+				"common/history/military_formations",
+				"common/history/pops",
+				"common/history/population",
+				"common/history/power_blocs",
+				"common/history/production_methods",
+				"common/history/states",
+				"common/history/trade",
+                "common/history/treaties"
+    ]
+  }
+}

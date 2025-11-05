@@ -1,0 +1,7 @@
+﻿#group = {
+#	name = "test_group"
+#	order = {
+#		"NEW_ACHIEVEMENT_1_0"
+# 		"NEW_ACHIEVEMENT_2_0"
+#	}
+#}
